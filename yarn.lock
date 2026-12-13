@@ -2,12 +2,12 @@
 # yarn lockfile v1
 
 
-"@puppeteer/browsers@3.3.1":
-  version "3.3.1"
-  resolved "https://registry.yarnpkg.com/@puppeteer/browsers/-/browsers-3.3.1.tgz#de985ef79e13771952a811101976cbbfa22c2419"
-  integrity sha512-uPUGYSnpCmCbCgY+eGXeneCDeLmNOjNxeyyXhxPyYRg/E6ZKQqsNDB+njfrtFqRuv3I/n/Gt1xNc+yeqatR3Xw==
+"@puppeteer/browsers@3.3.2":
+  version "3.3.2"
+  resolved "https://registry.yarnpkg.com/@puppeteer/browsers/-/browsers-3.3.2.tgz#cf84735d662deca82c2921f3ee4339cf7c7e5802"
+  integrity sha512-1rWoNCQQycUgZX0Wtn3yQBO58zxFaQa6DXMXLHZC4lNPpS5SJ1FDEzdl5iNf6d4TXERXdAl9j7aw1h8it8VqFA==
   dependencies:
-    modern-tar "^0.8.6"
+    modern-tar "^0.8.7"
     yargs "^18.0.0"
 
 ajv@^6.12.3:
@@ -127,10 +127,10 @@ delayed-stream@~1.0.0:
   resolved "https://registry.yarnpkg.com/delayed-stream/-/delayed-stream-1.0.0.tgz#df3ae199acadfb7d440aaae0b29e2272b24ec619"
   integrity sha512-ZySD7Nf91aLB0RxL4KGrKHBXl7Eds1DAmEdcoVawXnLD7SDhpNgtuII2aAkg7a7QS41jxPSZ17p4VdGnMHk3MQ==
 
-devtools-protocol@0.0.1724436:
-  version "0.0.1724436"
-  resolved "https://registry.yarnpkg.com/devtools-protocol/-/devtools-protocol-0.0.1724436.tgz#8a8fb2c7d07b5d78f225b033b7f70642a05969ce"
-  integrity sha512-GcO1782pvzpmY4pQO1zjr8WZ95Wv8GodOs0v5J9QWwLGulTzfYIYECEd9iUsnqJmcehu+VMKxZquvjY8T2jhAA==
+devtools-protocol@0.0.1734725:
+  version "0.0.1734725"
+  resolved "https://registry.yarnpkg.com/devtools-protocol/-/devtools-protocol-0.0.1734725.tgz#0b6cdfe7e5eae1772d1f9e68336ba5aeff811c21"
+  integrity sha512-MR4wa1X950I/Xah+jSm5WyquFKm/7vWX1tzTCxqDlu2Oxb7sGHkZ3kMk/xKpCbJt1iwSvKTxwV6PSnJNw73Xqg==
 
 ecc-jsbn@~0.1.1:
   version "0.1.2"
@@ -295,7 +295,7 @@ mitt@^3.0.1:
   resolved "https://registry.yarnpkg.com/mitt/-/mitt-3.0.1.tgz#ea36cf0cc30403601ae074c8f77b7092cdab36d1"
   integrity sha512-vKivATfr97l2/QBCYAkXYDbrIWPM2IIKEl7YPhjCvKlG3kE2gm+uBo6nEXK3M5/Ffh/FLpKExzOQ3JJoJGFKBw==
 
-modern-tar@^0.8.6:
+modern-tar@^0.8.7:
   version "0.8.7"
   resolved "https://registry.yarnpkg.com/modern-tar/-/modern-tar-0.8.7.tgz#17851bd0bd3999c1a41ac1625e98ac8faef5ff6e"
   integrity sha512-q17gyzLiCw2wf/Rcl5c3EA5ynB2hOHb5+qMpbaILOQBaTiBx9bumfXC5sMk0wQrVoLtlBhW77dJTnLArlczsGg==
@@ -322,34 +322,34 @@ punycode@^2.1.0, punycode@^2.1.1, punycode@^2.3.1:
   resolved "https://registry.yarnpkg.com/punycode/-/punycode-2.3.1.tgz#027422e2faec0b25e1549c3e1bd8309b9133b6e5"
   integrity sha512-vYt7UD1U9Wg6138shLtLOvdAu+8DsC/ilFtEVHcH+wydcSpNE20AfSOduf6MkRFahL5FY7X1oU7nKVZFtfq8Fg==
 
-puppeteer-core@26.0.0:
-  version "26.0.0"
-  resolved "https://registry.yarnpkg.com/puppeteer-core/-/puppeteer-core-26.0.0.tgz#dc668fb139cf686605bed0d18c91dab49e10e4bb"
-  integrity sha512-GNnGKv4g7uXepoXMsQGt8ghgongs9MKF/lzN5RDlbpEY0IOY9G46NfHZmw1IcEUyB9ufeAZh+PZ6NdvJkHzvBQ==
+puppeteer-core@26.1.0:
+  version "26.1.0"
+  resolved "https://registry.yarnpkg.com/puppeteer-core/-/puppeteer-core-26.1.0.tgz#deead4671cb1d773d377192d9312e411e53a7ecb"
+  integrity sha512-zDIIi8ja5hGSg4uujrrUELLe2neNDSwRIdmzRCjVMGyUJyf72cpMxYvVZUW8PG1mjQSaflcBM++4aZe4ZRIOrA==
   dependencies:
-    "@puppeteer/browsers" "3.3.1"
+    "@puppeteer/browsers" "3.3.2"
     chromium-bidi "157.0.8090-0"
-    devtools-protocol "0.0.1724436"
+    devtools-protocol "0.0.1734725"
     typed-query-selector "^2.12.4"
     webdriver-bidi-protocol "1.0.2"
-    ws "^8.23.0"
+    ws "^8.23.1"
 
-puppeteer@^26.0.0:
-  version "26.0.0"
-  resolved "https://registry.yarnpkg.com/puppeteer/-/puppeteer-26.0.0.tgz#5ee5e1b61619a70f600b5a015f44eede92904d87"
-  integrity sha512-68uLqSYpk1DZ2sSjmlrmnPIACEbyRYSyuKOhl0pCFXcR49wZ5YzaAHBdBnUMwOGj4JBQZcuzWg0+Xz9MLy5F0w==
+puppeteer@^26.1.0:
+  version "26.1.0"
+  resolved "https://registry.yarnpkg.com/puppeteer/-/puppeteer-26.1.0.tgz#baceff958d29267505a4c8a715e67752f6e20224"
+  integrity sha512-Jrw9dAKNSF59GE8uLPeb1ep6YVnXQSGVtoLcETh4EzZgr/s0fwA1PAUov3rwlQqmN1fGOticlpU8lNJCJxeP+A==
   dependencies:
-    "@puppeteer/browsers" "3.3.1"
+    "@puppeteer/browsers" "3.3.2"
     chromium-bidi "157.0.8090-0"
-    devtools-protocol "0.0.1724436"
+    devtools-protocol "0.0.1734725"
     lilconfig "^3.1.5"
-    puppeteer-core "26.0.0"
+    puppeteer-core "26.1.0"
     typed-query-selector "^2.12.4"
 
 qs@~6.5.2:
-  version "6.5.5"
-  resolved "https://registry.yarnpkg.com/qs/-/qs-6.5.5.tgz#7c9442fc3f1c58bb52ac57ad09db63ba68916395"
-  integrity sha512-mzR4sElr1bfCaPJe7m8ilJ6ZXdDaGoObcYR0ZHSsktM/Lt21MVHj5De30GQH2eiZ1qGRTO7LCAzQsUeXTNexWQ==
+  version "6.5.6"
+  resolved "https://registry.yarnpkg.com/qs/-/qs-6.5.6.tgz#6def01f8eb79624b32c460fa39221b7e4be79a1a"
+  integrity sha512-+idRMW1DheByzOJ3QvEyRQsF+FQoQdJU7TvLNb9kaKzn3IVeGGTVGUE66xsW8YRztp0JmzobGY80OQDPDMtXmw==
 
 request-promise-core@1.1.4:
   version "1.1.4"
@@ -527,10 +527,10 @@ wrap-ansi@^9.0.0:
     string-width "^7.0.0"
     strip-ansi "^7.1.0"
 
-ws@^8.23.0:
-  version "8.23.1"
-  resolved "https://registry.yarnpkg.com/ws/-/ws-8.23.1.tgz#7e32c1948f0a77872fa2fd0580970683986b5fdc"
-  integrity sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==
+ws@^8.23.1:
+  version "8.23.2"
+  resolved "https://registry.yarnpkg.com/ws/-/ws-8.23.2.tgz#89f3d8190079bc1ee97e093d4c8954feb5df523b"
+  integrity sha512-k8Zc7HsqpROHbKpQHKLrwhmxCjtQjinQaM0+9KTmMvwl+kKvLKS3DZWvJYcBVcc1bRX0lo9T0zgVwmmclQ9V7g==
 
 y18n@^5.0.5:
   version "5.0.8"
@@ -543,9 +543,9 @@ yargs-parser@^22.0.0:
   integrity sha512-rwu/ClNdSMpkSrUb+d6BRsSkLUq1fmfsY6TOpYzTwvwkg1/NRG85KBy3kq++A8LKQwX6lsu+aWad+2khvuXrqw==
 
 yargs@^18.0.0:
-  version "18.2.0"
-  resolved "https://registry.yarnpkg.com/yargs/-/yargs-18.2.0.tgz#c258276baa935fe8fb911d986067f6d0733e8608"
-  integrity sha512-9OpKOLeaoNFecEp7P6iYbzze/5CqWoH7N3SMs/6y1XF4nMvFMspEGZzJ6uFi9MmQwXhyzqYoSEKO3tvA3Z/o2w==
+  version "18.2.1"
+  resolved "https://registry.yarnpkg.com/yargs/-/yargs-18.2.1.tgz#67d17e99cdf176b97ce2928716896edfe4e76636"
+  integrity sha512-0jkW1G4tKoGBS83KX29iv8yjnnfWi2mpl/llURSvX+ldzzowcb7yfhGNWtoInymcYjRSqh1n/ZfcuJZoc/fZfQ==
   dependencies:
     cliui "^9.0.1"
     escalade "^3.1.1"
